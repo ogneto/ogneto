@@ -1,4 +1,4 @@
-## Olá. Me chamo Og Silva Neto. Desenvolvedor Júnior! 🫡
+## Olá. Me chamo Og Silva Neto. Sou Software Developer! 🫡
 
 <h1>Tecnologias que trabalho e estudo:</h1>
 
@@ -17,6 +17,4 @@
   <a href="https://www.linkedin.com/in/og-silva-neto-a19248248/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   
 </div>
-
-![1000GIF](https://github.com/user-attachments/assets/ff979045-96d8-41b1-b998-877d38ee9c61)
 
