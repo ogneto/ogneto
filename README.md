@@ -1,4 +1,4 @@
-## Olá. Me chamo Og Silva Neto. Desenvolvedor Júnuor! 🫡
+## Olá. Me chamo Og Silva Neto. Desenvolvedor Júnior! 🫡
 
 <h1>Tecnologias que trabalho e estudo:</h1>
 
