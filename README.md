@@ -1,6 +1,6 @@
-## Olá. Me chamo Og Silva Neto. Software Developer!
+<h1> Olá. Me chamo Og Silva Neto. Software Developer! </h1> 
 
-<h1>Tecnologias que trabalho e estudo:</h1>
+<h3>Tecnologias que trabalho e estudo:</h3>
 
 <div style="display: inline_block"><br>
   <img align="center" alt="OG - TS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
