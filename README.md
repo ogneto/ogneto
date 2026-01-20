@@ -1,4 +1,4 @@
-## Olá. Me chamo Og Silva Neto. Sou Software Developer! 🫡
+## Olá. Me chamo Og Silva Neto. Software Developer! 🫡
 
 <h1>Tecnologias que trabalho e estudo:</h1>
 
